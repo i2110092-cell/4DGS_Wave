@@ -23,7 +23,7 @@ from simple_knn._C import distCUDA2
 from utils.graphics_utils import BasicPointCloud
 from utils.general_utils import strip_symmetric, build_scaling_rotation
 # from utils.point_utils import addpoint, combine_pointcloud, downsample_point_cloud_open3d, find_indices_in_A
-from scene.deformationForWave import deform_network
+from scene.deformation import deform_network
 from scene.regulation import compute_plane_smoothness
 class GaussianModel:
 
